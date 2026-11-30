@@ -15,6 +15,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #2563eb;outline-offset:4p
 #team .team-box{height:100%}
 #team .team-box figure{flex:none}
 #team .team-box figure img{display:block;width:128px;height:128px;object-fit:cover;border-radius:50%}
+#team .team-box figure img.quynh-tram-portrait{object-position:center top}
 #team .team-box .title{display:flex;align-items:center;justify-content:center;min-height:2.6em;width:100%}
 #team .researchers-grid .team-box .subtitle{min-height:2.8em;width:100%}
 
